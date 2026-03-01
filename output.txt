@@ -1,0 +1,41 @@
+
+Output no.1
+
+Fibonacci:
+
+Fib(5)
+Naive: 5, Calls: 15
+Memo: 5, Calls: 9
+
+Fib(10)
+Naive: 55, Calls: 177
+Memo: 55, Calls: 19
+
+Fib(20)
+Naive: 6765, Calls: 21891
+Memo: 6765, Calls: 39
+
+Fib(30)
+Naive: 832040, Calls: 2692537
+Memo: 832040, Calls: 59
+Factorial:
+fact(0) = 1
+fact(1) = 1
+fact(5) = 120
+fact(10) = 3628800
+
+Binary Search:
+Search 7 -> 3
+Search 1 -> 0
+Search 13 -> 6
+Search 2 -> -1
+Search in empty array -> -1
+
+Tower of Hanoi (n=3):
+Moving disk 1 from A to C
+Moving disk 2 from B to C
+Moving disk 1 from B to A
+Moving disk 3 from A to C
+Moving disk 1 from C to B
+Moving disk 2 from A to B
+Moving disk 1 from A to C
